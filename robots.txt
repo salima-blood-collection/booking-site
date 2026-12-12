@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://salima-blood-collection.github.io/sitemap.xml
+Sitemap: https://salima-blood-collection.github.io/booking-site/sitemap.xml
