@@ -1,0 +1,26 @@
+# Salima Blood Collection
+
+> Blood testing and home blood sample collection service in Goa, India.
+
+## Business Information
+
+Name: Salima Blood Collection
+Local Name: सलीमा ब्लड कलेक्शन
+Category: Blood Testing Service
+Address: Sakhali Housing Board Colony, Harvale, Goa 403505
+Website: https://salima-blood-collection.github.io/booking-site/
+
+## Services
+
+- Home blood sample collection
+- Diagnostic blood testing
+- Health checkup packages
+- WhatsApp appointment booking
+
+## Booking
+
+Customers can contact the business through WhatsApp.
+
+## Location
+
+Harvale, Sakhali, Goa, India.
